@@ -148,8 +148,4 @@ I am constantly exploring new technologies to build scalable, high-performance a
   <a href="tel:+50584378976"><img src="https://img.shields.io/badge/NICARAGUAN%20Phone-%2B505%20(8437--8976)-25D366?style=for-the-badge&logo=whatsapp&logoColor=white" alt="Phone"></a>
 </p>
 
-<div align="center">
-⭐️ From <b>Juan Romero</b> | Let's build up the future! 🚀
-</div>
-
 <img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&height=110&section=footer" width="100%">
