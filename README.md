@@ -4,11 +4,11 @@
   <h1 align="center">Hi there 🫡, I'm Juan Romero</h1>
 
   <p align="center">
-    <img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&pause=1000&color=f5d469&center=true&vCenter=true&width=435&lines=Software+Engineer;Backend+Developer;Cloud+Enthusiast;" alt="Typing SVG" />
+    <img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&pause=1000&color=f5d469&center=true&vCenter=true&width=435&lines=Software+Engineer;Backend+Developer;Frontend+Developer;" alt="Typing SVG" />
   </p>
 
   <p align="center">
-    Software Engineer | Backend Systems | Cloud Architecture Aspirant
+    Software Engineer | Backend Systems | Frontend Designs
   </p>
 </div>
 
@@ -73,9 +73,6 @@ I am constantly exploring new technologies to build scalable, high-performance a
     <tr>
       <td align="center" style="border: none;">
         <img src="https://skillicons.dev/icons?i=angular" width="45" height="45" alt="Angular"/><br>Angular
-      </td>
-      <td align="center" style="border: none;">
-        <img src="https://skillicons.dev/icons?i=vue" width="45" height="45" alt="Vue.js"/><br>Vue.js
       </td>
       <td align="center" style="border: none;">
         <img src="https://techstack-generator.vercel.app/react-icon.svg" width="45" height="45" alt="React"/><br>React
