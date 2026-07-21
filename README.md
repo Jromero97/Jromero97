@@ -22,7 +22,7 @@
 
 ---
 
-## <p align="center"><samp> I am a Software Engineer specializing in backend systems, microservices, and database architecture. </samp></p>
+## <p align="center"><samp>Full Stack Software Engineer helping organizations scale digital products through robust architecture, efficient APIs, and cloud-native infrastructure (TypeScript · Python · AWS). </samp></p>
 
 I am constantly exploring new technologies to build scalable, high-performance applications. I focus on creating clean, efficient, and maintainable code, with a deep interest in distributed systems and modern cloud infrastructure. 
 
